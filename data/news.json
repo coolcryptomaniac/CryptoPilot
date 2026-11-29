@@ -171,6 +171,13 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 29 Nov 2026 07:55:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sat, 28 Nov 2026 13:55:00 +0000"
@@ -330,11 +337,11 @@
       "published": "Thu, 26 Nov 2026 21:33:47 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-      "url": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 26 Nov 2026 21:13:53 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+      "published": "2026-11-29 06:15:29"
     },
     {
       "source": "Investing.com",
@@ -398,13 +405,6 @@
       "title": "Bitcoin recovers after hit from ETF outflows, AI rout, and hot U.S. economic data",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-extends-losses-below-59000-as-etf-outflows-weigh-5049793",
       "published": "2026-11-25 23:02:43"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "SimpleSwap Marks One Year Inside the ELLIPAL App as Swaps Grow Fivefold",
-      "url": "https://www.investing.com/news/cryptocurrency-news/simpleswap-marks-one-year-inside-the-ellipal-app-as-swaps-grow-fivefold-5051230",
-      "published": "2026-11-25 16:34:12"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-11-29T00:39:14.735171+00:00",
+  "fetchedAt": "2026-11-29T08:47:09.273848+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
