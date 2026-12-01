@@ -3,6 +3,62 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+      "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+      "published": "Tue, 01 Dec 2026 11:43:15 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+      "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+      "published": "Tue, 01 Dec 2026 10:46:47 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+      "published": "Tue, 01 Dec 2026 09:56:03 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+      "published": "Tue, 01 Dec 2026 06:35:42 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+      "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+      "published": "Tue, 01 Dec 2026 05:41:39 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+      "published": "Tue, 01 Dec 2026 04:24:06 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "published": "Mon, 30 Nov 2026 23:29:27 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "published": "Mon, 30 Nov 2026 23:14:31 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
       "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
       "published": "Mon, 30 Nov 2026 20:38:01 +0000"
@@ -94,7 +150,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
       "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
       "published": "Mon, 30 Nov 2026 05:13:26 +0000"
     },
@@ -113,60 +169,74 @@
       "published": "Sun, 29 Nov 2026 22:37:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Prediction market court moves will take some time: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-      "published": "Sun, 29 Nov 2026 22:22:44 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 10:40:06 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-      "published": "Sun, 29 Nov 2026 18:27:05 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 09:49:59 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-      "published": "Sun, 29 Nov 2026 12:43:57 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 08:49:40 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "published": "Sat, 28 Nov 2026 19:06:11 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 08:25:07 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "published": "Sat, 28 Nov 2026 16:01:54 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 06:00:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 04:30:35 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "published": "Sat, 28 Nov 2026 13:02:18 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 01 Dec 2026 00:37:27 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "published": "Sat, 28 Nov 2026 09:32:51 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 23:54:05 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 22:42:35 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 30 Nov 2026 22:37:43 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -195,13 +265,6 @@
       "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
       "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 30 Nov 2026 17:12:32 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 30 Nov 2026 14:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -274,67 +337,11 @@
       "published": "Mon, 30 Nov 2026 03:00:46 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 23:10:47 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 13:18:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 11:30:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 10:38:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 29 Nov 2026 07:55:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 13:28:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 10:31:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 28 Nov 2026 07:43:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 27 Nov 2026 21:15:29 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
+      "published": "2026-12-01 06:01:03"
     },
     {
       "source": "Investing.com",
@@ -398,13 +405,6 @@
       "title": "BASIS Opens First-Round Applications for Card Offering Cashback in the Asset Spent",
       "url": "https://www.investing.com/news/cryptocurrency-news/basis-opens-firstround-applications-for-card-offering-cashback-in-the-asset-spent-5053281",
       "published": "2026-11-27 10:41:20"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin stays afloat above $60.5k, but rates, regulatory fears persist",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-recovers-to-605k-but-rates-regulatory-fears-persist-5052101",
-      "published": "2026-11-26 22:11:57"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-11-30T22:35:21.466735+00:00",
+  "fetchedAt": "2026-12-01T11:50:39.900971+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
