@@ -3,6 +3,90 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "published": "Fri, 04 Dec 2026 06:48:07 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "published": "Fri, 04 Dec 2026 06:05:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "published": "Fri, 04 Dec 2026 04:53:55 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "published": "Fri, 04 Dec 2026 04:16:22 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "published": "Thu, 03 Dec 2026 21:42:27 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "published": "Thu, 03 Dec 2026 18:27:37 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "published": "Thu, 03 Dec 2026 17:03:38 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "published": "Thu, 03 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "published": "Thu, 03 Dec 2026 15:26:36 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "published": "Thu, 03 Dec 2026 14:32:11 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "published": "Thu, 03 Dec 2026 13:45:02 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
       "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
       "published": "Thu, 03 Dec 2026 12:38:49 +0000"
@@ -38,7 +122,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+      "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
       "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
       "published": "Thu, 03 Dec 2026 10:00:49 +0000"
     },
@@ -85,95 +169,116 @@
       "published": "Thu, 03 Dec 2026 04:32:15 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Cash is getting tight again and the Dollar Index is rallying",
-      "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-      "published": "Thu, 03 Dec 2026 03:30:30 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 07:52:32 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-      "published": "Wed, 02 Dec 2026 19:48:01 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
-      "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
-      "published": "Wed, 02 Dec 2026 19:41:58 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-      "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
-      "published": "Wed, 02 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "published": "Wed, 02 Dec 2026 16:54:36 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "published": "Wed, 02 Dec 2026 16:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "published": "Wed, 02 Dec 2026 15:52:58 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Why crypto companies are rushing to get national bank status",
-      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-      "published": "Wed, 02 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-      "published": "Wed, 02 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "published": "Wed, 02 Dec 2026 13:45:23 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-      "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-      "published": "Wed, 02 Dec 2026 13:09:40 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "published": "Wed, 02 Dec 2026 12:33:53 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 07:17:55 +0000"
     },
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 13:15:52 +0000"
+      "published": "Fri, 04 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 04:52:59 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 00:37:19 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:27:13 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:10:02 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 21:58:24 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 21:09:19 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 20:19:09 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 18:49:01 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 18:06:57 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 17:21:49 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 16:54:43 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 14:19:39 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 13:46:01 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -185,7 +290,7 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
-      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
       "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Thu, 03 Dec 2026 11:23:21 +0000"
     },
@@ -232,109 +337,32 @@
       "published": "Wed, 02 Dec 2026 22:04:48 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 21:46:10 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+      "published": "2026-12-04 05:28:41"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 21:33:40 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+      "published": "2026-12-03 22:38:21"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 20:18:37 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "XRP Falls 10% In Selloff",
+      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
+      "published": "2026-12-03 18:23:03"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 19:54:42 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 19:13:27 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Frozen USD1 from Binance hack returned to exchange",
-      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 17:41:57 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 17:10:07 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-      "url": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-      "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 13:30:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-      "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 12:38:26 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Dutch cop jailed for stealing crypto using police records",
-      "url": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 12:13:07 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-      "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 11:05:55 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 10:32:23 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 09:51:47 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 08:32:09 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
+      "url": "https://www.investing.com/news/cryptocurrency-news/margex-launches-1m-tether-gold-xaut-airdrop-campaign-running-through-december-18-5065013",
+      "published": "2026-12-03 15:47:56"
     },
     {
       "source": "Investing.com",
@@ -349,13 +377,6 @@
       "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
       "published": "2026-12-03 12:43:27"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
-      "published": "2026-12-03 12:29:19"
     },
     {
       "source": "Investing.com",
@@ -384,27 +405,6 @@
       "title": "EOS Falls 10% In Rout",
       "url": "https://www.investing.com/news/cryptocurrency-news/eos-falls-10-in-rout-5063757",
       "published": "2026-12-03 09:41:01"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
-      "url": "https://www.investing.com/news/cryptocurrency-news/beyond-bitcoin-these-largecap-cryptos-are-at-heavy-discounts-heading-into-2027-93CH-5063265",
-      "published": "2026-12-03 05:08:25"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin languishes below $60k as December’s positive start fades out",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
-      "published": "2026-12-02 22:32:21"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "BDAG Community Establishes Independent Blockchain Operations and Completes Major Mainnet Upgrade Following BlockDAG Split",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bdag-community-establishes-independent-blockchain-operations-and-completes-major-mainnet-upgrade-following-blockdag-split-5062405",
-      "published": "2026-12-02 19:58:28"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-03T13:25:02.116661+00:00",
+  "fetchedAt": "2026-12-04T08:37:14.303184+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
