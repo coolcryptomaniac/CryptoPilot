@@ -3,9 +3,44 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "published": "Fri, 04 Dec 2026 23:59:34 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "published": "Fri, 04 Dec 2026 23:51:40 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "published": "Fri, 04 Dec 2026 23:08:22 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "published": "Fri, 04 Dec 2026 20:22:40 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
       "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
       "published": "Fri, 04 Dec 2026 17:11:04 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "published": "Fri, 04 Dec 2026 16:40:07 +0000"
     },
     {
       "source": "CoinDesk",
@@ -52,7 +87,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
       "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
       "published": "Fri, 04 Dec 2026 11:00:12 +0000"
     },
@@ -134,39 +169,53 @@
       "published": "Thu, 03 Dec 2026 16:00:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "published": "Thu, 03 Dec 2026 15:26:36 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 22:46:06 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "published": "Thu, 03 Dec 2026 14:32:11 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 22:28:34 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 21:48:33 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "published": "Thu, 03 Dec 2026 13:45:02 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 21:18:52 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-      "published": "Thu, 03 Dec 2026 12:38:49 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 20:39:45 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 20:15:03 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 19:52:10 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -202,13 +251,6 @@
       "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
       "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 04 Dec 2026 13:49:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 13:27:41 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -295,46 +337,60 @@
       "published": "Thu, 03 Dec 2026 21:09:19 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 20:19:09 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Cardano Falls 11% In Selloff",
+      "url": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-selloff-5068258",
+      "published": "2026-12-04 22:48:00"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 18:49:01 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Ethereum Falls 11% In Rout",
+      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257",
+      "published": "2026-12-04 22:47:03"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 18:06:57 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Litecoin Falls 10% In Rout",
+      "url": "https://www.investing.com/news/cryptocurrency-news/litecoin-falls-10-in-rout-5068249",
+      "published": "2026-12-04 22:42:00"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Who gets paid when stablecoins reach Jamaica?",
-      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 17:21:49 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+      "published": "2026-12-04 22:00:54"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 16:54:43 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin Falls 10% In Selloff",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-selloff-5068011",
+      "published": "2026-12-04 21:12:02"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 14:19:39 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "XRP Falls 10% In Bearish Trade",
+      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-bearish-trade-5067917",
+      "published": "2026-12-04 20:05:04"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
+      "url": "https://www.investing.com/news/cryptocurrency-news/apertum-announces-tether-gold-and-payment-initiatives-as-aptm-rallies-over-10-5067826",
+      "published": "2026-12-04 18:09:02"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin dips $50,000",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-50000-432SI-5067818",
+      "published": "2026-12-04 18:04:02"
     },
     {
       "source": "Investing.com",
@@ -349,62 +405,6 @@
       "title": "Standard Chartered warns of Bitcoin vulnerabilities, cuts forecasts through 2030",
       "url": "https://www.investing.com/news/cryptocurrency-news/standard-chartered-warns-of-bitcoin-vulnerabilities-cuts-forecasts-through-2030-5067748",
       "published": "2026-12-04 17:01:04"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin slumps, crypto-exposed stocks fall amid AI security fears",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-      "published": "2026-12-04 15:17:00"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Could Bitcoin’s biggest strength become its biggest weakness? BCA explains",
-      "url": "https://www.investing.com/news/cryptocurrency-news/could-bitcoins-biggest-strength-become-its-biggest-weakness-bca-explains-5067534",
-      "published": "2026-12-04 14:21:48"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
-      "published": "2026-12-03 22:38:21"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "XRP Falls 10% In Selloff",
-      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
-      "published": "2026-12-03 18:23:03"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
-      "url": "https://www.investing.com/news/cryptocurrency-news/margex-launches-1m-tether-gold-xaut-airdrop-campaign-running-through-december-18-5065013",
-      "published": "2026-12-03 15:47:56"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
-      "url": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
-      "published": "2026-12-03 12:43:27"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
-      "published": "2026-12-03 12:43:27"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Cardano Falls 11% In Bearish Trade",
-      "url": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
-      "published": "2026-12-03 12:11:55"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-04T17:58:08.087310+00:00",
+  "fetchedAt": "2026-12-05T00:58:27.879017+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
