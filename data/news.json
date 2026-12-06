@@ -339,6 +339,13 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
+      "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+      "published": "2026-12-06 05:34:07"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
       "title": "Bitcoin trims losses to trade 5% lower after quantum computing fears spark selloff",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
       "published": "2026-12-05 22:40:58"
@@ -398,13 +405,6 @@
       "title": "XRP Falls 10% In Bearish Trade",
       "url": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-bearish-trade-5067917",
       "published": "2026-12-04 20:05:04"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
-      "url": "https://www.investing.com/news/cryptocurrency-news/apertum-announces-tether-gold-and-payment-initiatives-as-aptm-rallies-over-10-5067826",
-      "published": "2026-12-04 18:09:02"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-06T00:04:23.275085+00:00",
+  "fetchedAt": "2026-12-06T07:32:32.974304+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
