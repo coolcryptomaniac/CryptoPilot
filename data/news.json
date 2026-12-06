@@ -3,7 +3,14 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published": "Sun, 06 Dec 2026 16:31:23 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "published": "Sat, 05 Dec 2026 17:56:00 +0000"
     },
@@ -162,18 +169,39 @@
       "published": "Fri, 04 Dec 2026 09:41:21 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-      "published": "Fri, 04 Dec 2026 06:48:07 +0000"
-    },
-    {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 14:31:00 +0000"
+      "published": "Sun, 06 Dec 2026 14:20:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 14:08:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 10:40:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 07:40:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -309,39 +337,46 @@
       "published": "Fri, 04 Dec 2026 07:52:32 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 07:17:55 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 04:52:59 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 00:37:19 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 22:27:13 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "XRP Climbs 10% In a Green Day",
+      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
+      "published": "2026-12-06 15:28:06"
     },
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market",
+      "title": "Cardano Climbs 10% In a Green Day",
+      "url": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-in-a-green-day-5069619",
+      "published": "2026-12-06 12:34:06"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Ethereum Climbs 11% In a Green Day",
+      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-11-in-a-green-day-5069618",
+      "published": "2026-12-06 12:33:03"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin Climbs 10% In a Green Day",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-10-in-a-green-day-5069616",
+      "published": "2026-12-06 12:31:04"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
-      "published": "2026-12-06 05:34:07"
+      "published": "2026-12-06 10:26:53"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Why could Bitcoin struggle more than Ethereum with quantum-security upgrades?",
+      "url": "https://www.investing.com/news/cryptocurrency-news/why-could-bitcoin-struggle-more-than-ethereum-with-quantumsecurity-upgrades-5069528",
+      "published": "2026-12-06 07:45:55"
     },
     {
       "source": "Investing.com",
@@ -370,41 +405,6 @@
       "title": "Cardano Falls 11% In Selloff",
       "url": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-selloff-5068258",
       "published": "2026-12-04 22:48:00"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Ethereum Falls 11% In Rout",
-      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-11-in-rout-5068257",
-      "published": "2026-12-04 22:47:03"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Litecoin Falls 10% In Rout",
-      "url": "https://www.investing.com/news/cryptocurrency-news/litecoin-falls-10-in-rout-5068249",
-      "published": "2026-12-04 22:42:00"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-      "published": "2026-12-04 22:00:54"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin Falls 10% In Selloff",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-selloff-5068011",
-      "published": "2026-12-04 21:12:02"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "XRP Falls 10% In Bearish Trade",
-      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-bearish-trade-5067917",
-      "published": "2026-12-04 20:05:04"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-06T07:32:32.974304+00:00",
+  "fetchedAt": "2026-12-06T17:09:07.703593+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
