@@ -3,6 +3,41 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "published": "Mon, 07 Dec 2026 05:27:16 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "published": "Mon, 07 Dec 2026 05:15:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "published": "Mon, 07 Dec 2026 05:02:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "published": "Mon, 07 Dec 2026 04:54:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "published": "Mon, 07 Dec 2026 04:39:32 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
       "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
       "published": "Sun, 06 Dec 2026 19:30:00 +0000"
@@ -134,39 +169,25 @@
       "published": "Fri, 04 Dec 2026 11:55:07 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "published": "Fri, 04 Dec 2026 11:20:46 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 06:00:11 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "published": "Fri, 04 Dec 2026 11:01:10 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 00:57:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "published": "Fri, 04 Dec 2026 11:00:12 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-      "published": "Fri, 04 Dec 2026 10:45:01 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "published": "Fri, 04 Dec 2026 10:27:10 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 06 Dec 2026 23:49:31 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -316,25 +337,18 @@
       "published": "Fri, 04 Dec 2026 13:01:00 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 12:38:40 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Litecoin Climbs 10% In Rally",
+      "url": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
+      "published": "2026-12-07 05:29:06"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 10:54:21 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 09:40:24 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin rises to $47.8k after AI, encryption fears spark crypto crash",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+      "published": "2026-12-07 00:26:35"
     },
     {
       "source": "Investing.com",
@@ -391,20 +405,6 @@
       "title": "Binance to move cold-wallet assets, commits $10 mln to quantum security",
       "url": "https://www.investing.com/news/cryptocurrency-news/binance-to-move-coldwallet-assets-commits-10-mln-to-quantum-security-5068861",
       "published": "2026-12-05 11:18:16"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "EOS Falls 14% In Rout",
-      "url": "https://www.investing.com/news/cryptocurrency-news/eos-falls-14-in-rout-5068783",
-      "published": "2026-12-05 10:02:58"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Cardano Falls 11% In Selloff",
-      "url": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-selloff-5068258",
-      "published": "2026-12-04 22:48:00"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-06T23:22:20.160756+00:00",
+  "fetchedAt": "2026-12-07T08:11:12.374159+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
