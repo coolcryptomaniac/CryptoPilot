@@ -3,6 +3,41 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "published": "Tue, 08 Dec 2026 05:29:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "published": "Tue, 08 Dec 2026 05:21:11 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "published": "Tue, 08 Dec 2026 04:02:52 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+      "published": "Tue, 08 Dec 2026 01:27:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+      "published": "Mon, 07 Dec 2026 23:21:40 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
       "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
       "published": "Mon, 07 Dec 2026 19:09:10 +0000"
@@ -134,39 +169,53 @@
       "published": "Mon, 07 Dec 2026 05:02:08 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
-      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
-      "published": "Mon, 07 Dec 2026 04:54:08 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-      "published": "Mon, 07 Dec 2026 04:39:32 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 05:57:10 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "published": "Sun, 06 Dec 2026 19:30:00 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 04:57:35 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "published": "Sun, 06 Dec 2026 16:31:23 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 03:22:43 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "published": "Sat, 05 Dec 2026 17:56:00 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 00:57:41 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 22:18:21 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 07 Dec 2026 22:05:31 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -209,13 +258,6 @@
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 07 Dec 2026 16:52:29 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 14:10:09 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -295,46 +337,32 @@
       "published": "Sun, 06 Dec 2026 23:18:18 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 14:08:00 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "EOS Falls 16% In Selloff",
+      "url": "https://www.investing.com/news/cryptocurrency-news/eos-falls-16-in-selloff-5072556",
+      "published": "2026-12-08 06:03:02"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 14:00:00 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
+      "published": "2026-12-08 03:15:22"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 10:40:00 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin Security Consortium backs post-quantum upgrade plan",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-security-consortium-backs-postquantum-upgrade-plan-93CH-5072007",
+      "published": "2026-12-07 22:10:39"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 06 Dec 2026 07:40:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 14:23:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 05 Dec 2026 10:23:00 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin jumps above $47k as encryption fears cools",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+      "published": "2026-12-07 22:03:01"
     },
     {
       "source": "Investing.com",
@@ -342,13 +370,6 @@
       "title": "EOS Climbs 16% In Bullish Trade",
       "url": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-16-in-bullish-trade-5071725",
       "published": "2026-12-07 20:46:01"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin rebounds to $46.5k after AI, encryption fears spark crypto crash",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
-      "published": "2026-12-07 14:52:02"
     },
     {
       "source": "Investing.com",
@@ -384,27 +405,6 @@
       "title": "Litecoin Climbs 10% In Rally",
       "url": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
       "published": "2026-12-07 05:29:06"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "XRP Climbs 10% In a Green Day",
-      "url": "https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
-      "published": "2026-12-06 15:28:06"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Cardano Climbs 10% In a Green Day",
-      "url": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-in-a-green-day-5069619",
-      "published": "2026-12-06 12:34:06"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Ethereum Climbs 11% In a Green Day",
-      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-11-in-a-green-day-5069618",
-      "published": "2026-12-06 12:33:03"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-07T21:53:41.558022+00:00",
+  "fetchedAt": "2026-12-08T07:42:25.161770+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
