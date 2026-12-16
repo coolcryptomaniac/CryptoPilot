@@ -3,7 +3,84 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Bitcoin slips below $45,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "published": "Tue, 15 Dec 2026 21:19:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "published": "Tue, 15 Dec 2026 17:43:48 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "published": "Tue, 15 Dec 2026 17:35:46 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "published": "Tue, 15 Dec 2026 17:03:53 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "published": "Tue, 15 Dec 2026 14:55:50 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "published": "Tue, 15 Dec 2026 13:03:45 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "published": "Tue, 15 Dec 2026 12:15:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
+      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "published": "Tue, 15 Dec 2026 10:46:49 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "published": "Tue, 15 Dec 2026 10:21:44 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "published": "Tue, 15 Dec 2026 07:53:16 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
       "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
       "published": "Tue, 15 Dec 2026 04:42:43 +0000"
     },
@@ -92,81 +169,130 @@
       "published": "Mon, 14 Dec 2026 09:14:58 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "published": "Mon, 14 Dec 2026 07:54:15 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 22:31:49 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "published": "Mon, 14 Dec 2026 06:29:54 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 22:02:20 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-      "published": "Mon, 14 Dec 2026 05:16:13 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 21:47:40 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "published": "Sun, 13 Dec 2026 19:30:00 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 21:10:26 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "published": "Sun, 13 Dec 2026 17:56:09 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 20:44:48 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "published": "Sun, 13 Dec 2026 17:32:11 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 19:10:43 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "published": "Sun, 13 Dec 2026 15:31:17 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 18:19:39 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "published": "Sun, 13 Dec 2026 15:29:42 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 18:03:32 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "published": "Sat, 12 Dec 2026 18:55:27 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 17:38:26 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "published": "Sat, 12 Dec 2026 17:43:48 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 13:30:00 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "published": "Sat, 12 Dec 2026 17:16:39 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 13:17:47 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 12:49:58 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 11:39:06 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 10:57:55 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 09:48:27 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 07:49:13 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 15 Dec 2026 05:38:11 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -181,13 +307,6 @@
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Mon, 14 Dec 2026 23:39:02 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 22:52:54 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -218,123 +337,25 @@
       "published": "Mon, 14 Dec 2026 20:08:57 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 18:18:19 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192",
+      "published": "2026-12-15 22:22:06"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 17:27:42 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitrue AI Offers 1,000 USDT in New User Rewards as BTC Eyes Double Bottom",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitrue-ai-offers-1000-usdt-in-new-user-rewards-as-btc-eyes-double-bottom-5087495",
+      "published": "2026-12-15 13:33:26"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 13:22:54 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 13:00:03 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 11:49:54 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 10:50:07 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 10:25:49 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 08:13:59 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 07:36:02 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 02:25:13 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 14 Dec 2026 00:02:43 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 23:16:27 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 12:15:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 10:11:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sun, 13 Dec 2026 07:07:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 12:02:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Sat, 12 Dec 2026 09:13:00 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "NOWPayments Adds Merchant-Defined Crypto Payment Security Rules for Payouts",
+      "url": "https://www.investing.com/news/cryptocurrency-news/nowpayments-adds-merchantdefined-crypto-payment-security-rules-for-payouts-5087298",
+      "published": "2026-12-15 12:32:19"
     },
     {
       "source": "Investing.com",
@@ -342,13 +363,6 @@
       "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
       "url": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-50000-preipo-trading-competition-5086267",
       "published": "2026-12-15 03:13:52"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192",
-      "published": "2026-12-15 03:05:40"
     },
     {
       "source": "Investing.com",
@@ -391,20 +405,6 @@
       "title": "Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
       "published": "2026-12-13 17:32:26"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282",
-      "published": "2026-12-12 05:45:07"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
-      "url": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
-      "published": "2026-12-12 01:43:04"
     }
   ],
   "sources": [
@@ -427,7 +427,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-15T05:07:05.763800+00:00",
+  "fetchedAt": "2026-12-16T01:11:15.032034+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
