@@ -276,9 +276,9 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "title": "Bitcoin hovers near $47,000 as dormant wallets stir, exchange curbs tighten",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
-      "published": "2026-12-19 05:56:06"
+      "published": "2026-12-19 19:13:54"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-19T18:25:54.874884+00:00",
+  "fetchedAt": "2026-12-19T22:09:00.447734+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
