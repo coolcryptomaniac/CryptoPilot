@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "published": "Fri, 18 Dec 2026 23:42:28 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
       "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
       "published": "Fri, 18 Dec 2026 19:09:13 +0000"
@@ -97,13 +104,6 @@
       "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "published": "Thu, 17 Dec 2026 11:06:15 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "published": "Thu, 17 Dec 2026 09:38:54 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -276,9 +276,9 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin slips to $44.6k, set for weekly losses as crypto appetite remain dull",
+      "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
-      "published": "2026-12-18 15:01:28"
+      "published": "2026-12-18 22:34:31"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-18T22:47:48.406171+00:00",
+  "fetchedAt": "2026-12-19T02:10:14.126987+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
