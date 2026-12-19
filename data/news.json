@@ -276,6 +276,20 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
+      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+      "published": "2026-12-19 05:56:06"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Ethereum Climbs 10% In Bullish Trade",
+      "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
+      "published": "2026-12-19 02:05:04"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
       "title": "Bitcoin reverses course to inch higher, but heads for tenth weekly decline in 11",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
       "published": "2026-12-18 22:34:31"
@@ -328,20 +342,6 @@
       "title": "BTCC Exchange Wins \"Best Futures Trading Platform\" at The Cryptonomist Awards 2026",
       "url": "https://www.investing.com/news/cryptocurrency-news/btcc-exchange-wins-best-futures-trading-platform-at-the-cryptonomist-awards-2026-5092989",
       "published": "2026-12-17 14:53:34"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times",
-      "url": "https://www.investing.com/news/cryptocurrency-news/claireline-2026-stablecoin-year-end-report-finds-supply-fell-7-while-each-usdc-dollar-moved-about-190-times-5092177",
-      "published": "2026-12-17 11:19:05"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
-      "published": "2026-12-16 22:39:14"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-19T02:10:14.126987+00:00",
+  "fetchedAt": "2026-12-19T07:54:35.850214+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
