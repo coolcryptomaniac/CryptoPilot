@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
       "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
       "published": "Sat, 19 Dec 2026 13:00:00 +0000"
@@ -10,7 +17,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "published": "Sat, 19 Dec 2026 12:39:00 +0000"
     },
@@ -97,13 +104,6 @@
       "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
       "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "published": "Thu, 17 Dec 2026 16:09:17 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "published": "Thu, 17 Dec 2026 13:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-19T14:10:35.708919+00:00",
+  "fetchedAt": "2026-12-19T18:25:54.874884+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
