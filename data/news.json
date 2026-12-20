@@ -108,6 +108,13 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 20 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sun, 20 Dec 2026 12:15:00 +0000"
@@ -267,13 +274,6 @@
       "published": "Thu, 17 Dec 2026 20:05:06 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 17 Dec 2026 18:45:33 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-20T13:19:12.450546+00:00",
+  "fetchedAt": "2026-12-20T18:22:33.406450+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
