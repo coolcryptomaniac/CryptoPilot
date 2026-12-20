@@ -276,6 +276,13 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
+      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
+      "published": "2026-12-20 05:48:01"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
       "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
       "published": "2026-12-19 22:57:07"
@@ -335,13 +342,6 @@
       "title": "Ethereum Climbs 10% In Bullish Trade",
       "url": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
       "published": "2026-12-17 14:56:02"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "BTCC Exchange Wins \"Best Futures Trading Platform\" at The Cryptonomist Awards 2026",
-      "url": "https://www.investing.com/news/cryptocurrency-news/btcc-exchange-wins-best-futures-trading-platform-at-the-cryptonomist-awards-2026-5092989",
-      "published": "2026-12-17 14:53:34"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-20T00:57:53.106388+00:00",
+  "fetchedAt": "2026-12-20T06:19:17.050879+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
