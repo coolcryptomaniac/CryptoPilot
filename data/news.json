@@ -3,7 +3,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
       "published": "Wed, 23 Dec 2026 12:56:21 +0000"
     },
@@ -108,6 +108,41 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 21:19:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 19:00:13 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 18:08:28 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 17:40:18 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 23 Dec 2026 17:14:51 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 23 Dec 2026 12:54:54 +0000"
@@ -153,13 +188,6 @@
       "title": "China takes another swing at Bitcoin mining, this time targets rig production",
       "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 23 Dec 2026 09:00:17 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 05:57:22 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -246,32 +274,18 @@
       "published": "Tue, 22 Dec 2026 12:21:50 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 12:01:57 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
+      "url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854",
+      "published": "2026-12-23 20:56:21"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 11:40:44 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
-      "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 10:53:12 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 10:14:15 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
+      "url": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
+      "published": "2026-12-23 20:41:15"
     },
     {
       "source": "Investing.com",
@@ -328,20 +342,6 @@
       "title": "Aragon’s Post-Quantum Multisig Solution Secures Onchain Assets Now",
       "url": "https://www.investing.com/news/cryptocurrency-news/aragons-postquantum-multisig-solution-secures-onchain-assets-now-5100549",
       "published": "2026-12-22 14:57:28"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders",
-      "url": "https://www.investing.com/news/cryptocurrency-news/gptpowered-bitrue-ai-bot-celebrates-gptada-launch-with-special-rewards-for-crypto-traders-5100254",
-      "published": "2026-12-22 13:26:13"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "SimpleSwap Launches SimpleSwap Pay, Crypto Payment Links With Built-In Conversion From 2,800+ Assets",
-      "url": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-simpleswap-pay-crypto-payment-links-with-builtin-conversion-from-2800-assets-5099850",
-      "published": "2026-12-22 10:30:13"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-23T17:16:39.826660+00:00",
+  "fetchedAt": "2026-12-23T21:58:31.244335+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
