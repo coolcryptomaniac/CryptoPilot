@@ -3,7 +3,7 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "published": "Thu, 24 Dec 2026 13:17:43 +0000"
     },
@@ -104,6 +104,13 @@
       "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
       "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "published": "Tue, 22 Dec 2026 13:42:49 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -267,13 +274,6 @@
       "published": "Wed, 23 Dec 2026 00:55:18 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 23:02:28 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Bitcoin jumps to $49.5k as quantum-security optimism supports crypto",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-24T17:44:20.502447+00:00",
+  "fetchedAt": "2026-12-24T22:54:46.607512+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
