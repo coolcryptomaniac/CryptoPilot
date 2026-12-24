@@ -108,6 +108,20 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 01:28:26 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 00:20:48 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Wed, 23 Dec 2026 21:19:00 +0000"
@@ -260,18 +274,11 @@
       "published": "Tue, 22 Dec 2026 13:32:19 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 12:21:50 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+      "published": "2026-12-23 22:34:29"
     },
     {
       "source": "Investing.com",
@@ -293,13 +300,6 @@
       "title": "Bitcoin 2027 outlook: 5 forces that could shape the year",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
       "published": "2026-12-23 15:13:54"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
-      "published": "2026-12-23 15:12:46"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-23T21:58:31.244335+00:00",
+  "fetchedAt": "2026-12-24T02:38:33.064112+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
