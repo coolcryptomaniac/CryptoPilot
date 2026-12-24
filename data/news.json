@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "published": "Thu, 24 Dec 2026 13:17:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
       "published": "Thu, 24 Dec 2026 07:41:12 +0000"
@@ -99,11 +106,39 @@
       "published": "Tue, 22 Dec 2026 13:42:49 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
-      "published": "Tue, 22 Dec 2026 12:58:36 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 17:31:54 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 16:26:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 13:25:01 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 12:24:16 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 24 Dec 2026 10:56:22 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -111,13 +146,6 @@
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Thu, 24 Dec 2026 09:08:08 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 24 Dec 2026 06:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -246,39 +274,18 @@
       "published": "Tue, 22 Dec 2026 23:02:28 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 20:29:20 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 19:45:13 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 19:22:24 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 22 Dec 2026 19:09:44 +0000"
+      "source": "Investing.com",
+      "sourceId": "investing",
+      "title": "Bitcoin jumps to $49.5k as quantum-security optimism supports crypto",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+      "published": "2026-12-24 15:17:11"
     },
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin climbs above $48,000 as quantum-security optimism supports crypto",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-      "published": "2026-12-24 08:59:03"
+      "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+      "url": "https://www.investing.com/news/cryptocurrency-news/brale-launches-nx-a-postquantum-protocol-for-stablecoin-clearing-and-settlement-5103821",
+      "published": "2026-12-24 12:40:10"
     },
     {
       "source": "Investing.com",
@@ -335,13 +342,6 @@
       "title": "Bitcoin surges, closing in on $49k and heading for its best day since February",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
       "published": "2026-12-22 22:22:40"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bybit Pay Introduces Crypto Bill Payments in Selected LATAM Markets",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets-5100645",
-      "published": "2026-12-22 16:28:33"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-24T10:23:08.749452+00:00",
+  "fetchedAt": "2026-12-24T17:44:20.502447+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
