@@ -108,6 +108,20 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 21:50:46 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 25 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 25 Dec 2026 16:04:58 +0000"
@@ -260,25 +274,11 @@
       "published": "Wed, 23 Dec 2026 12:30:44 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 11:46:08 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 11:00:00 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "published": "2026-12-25 07:33:18"
+      "published": "2026-12-25 19:46:21"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-25T17:45:39.219372+00:00",
+  "fetchedAt": "2026-12-25T22:55:00.248865+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
