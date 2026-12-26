@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "published": "Sat, 26 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
       "published": "Sat, 26 Dec 2026 02:00:00 +0000"
@@ -99,11 +106,11 @@
       "published": "Thu, 24 Dec 2026 05:59:43 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "published": "Thu, 24 Dec 2026 05:28:15 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 26 Dec 2026 12:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -267,13 +274,6 @@
       "published": "Wed, 23 Dec 2026 12:54:54 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 12:30:44 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-26T09:58:35.790607+00:00",
+  "fetchedAt": "2026-12-26T16:24:50.269042+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
