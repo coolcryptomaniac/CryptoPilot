@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "published": "Sat, 26 Dec 2026 02:00:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
       "published": "Fri, 25 Dec 2026 17:00:00 +0000"
@@ -97,13 +104,6 @@
       "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
       "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
       "published": "Thu, 24 Dec 2026 05:28:15 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "published": "Wed, 23 Dec 2026 12:56:21 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -276,9 +276,9 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+      "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "published": "2026-12-25 19:46:21"
+      "published": "2026-12-26 00:04:43"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-25T22:55:00.248865+00:00",
+  "fetchedAt": "2026-12-26T02:59:58.435988+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
