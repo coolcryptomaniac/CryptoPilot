@@ -276,6 +276,13 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
+      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+      "published": "2026-12-27 03:42:15"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
       "title": "Coinbase hit by Christmas Day hack via deposit bug",
       "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
       "published": "2026-12-26 22:21:26"
@@ -335,13 +342,6 @@
       "title": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
       "url": "https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
       "published": "2026-12-23 14:43:17"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Bitrue Research Institute Releases Report Examining XRP’s Eight-Year Year-End Losing Streak",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-      "published": "2026-12-23 13:19:56"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-27T00:48:37.752745+00:00",
+  "fetchedAt": "2026-12-27T07:14:54.702772+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
