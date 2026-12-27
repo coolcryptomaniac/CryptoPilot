@@ -276,6 +276,13 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
+      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+      "published": "2026-12-26 22:21:26"
+    },
+    {
+      "source": "Investing.com",
+      "sourceId": "investing",
       "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
       "published": "2026-12-26 08:31:00"
@@ -335,13 +342,6 @@
       "title": "Bitrue Research Institute Releases Report Examining XRP’s Eight-Year Year-End Losing Streak",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
       "published": "2026-12-23 13:19:56"
-    },
-    {
-      "source": "Investing.com",
-      "sourceId": "investing",
-      "title": "Zcash rallies 31% as Anthropic research puts quantum-resistant crypto in focus",
-      "url": "https://www.investing.com/news/cryptocurrency-news/zcash-rallies-15-as-anthropic-research-puts-quantumresistant-crypto-in-focus-5101378",
-      "published": "2026-12-22 23:01:42"
     }
   ],
   "sources": [
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-26T20:53:41.549360+00:00",
+  "fetchedAt": "2026-12-27T00:48:37.752745+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
