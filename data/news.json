@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "published": "Sun, 27 Dec 2026 19:30:00 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
       "published": "Sat, 26 Dec 2026 17:30:00 +0000"
@@ -99,11 +106,11 @@
       "published": "Thu, 24 Dec 2026 07:41:12 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "published": "Thu, 24 Dec 2026 06:12:18 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 27 Dec 2026 18:00:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -267,13 +274,6 @@
       "published": "Wed, 23 Dec 2026 19:00:13 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 18:08:28 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-27T14:37:50.902051+00:00",
+  "fetchedAt": "2026-12-27T19:46:50.823923+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
