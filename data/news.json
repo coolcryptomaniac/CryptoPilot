@@ -108,6 +108,20 @@
     {
       "source": "Cointelegraph",
       "sourceId": "cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 27 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 27 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Sat, 26 Dec 2026 18:00:00 +0000"
@@ -260,25 +274,11 @@
       "published": "Wed, 23 Dec 2026 18:08:28 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 17:40:18 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 23 Dec 2026 17:14:51 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "published": "2026-12-27 03:42:15"
+      "published": "2026-12-27 10:39:20"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-27T07:14:54.702772+00:00",
+  "fetchedAt": "2026-12-27T14:37:50.902051+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
