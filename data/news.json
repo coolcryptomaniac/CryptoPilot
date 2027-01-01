@@ -276,9 +276,9 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin jumps above $50k as quantum-security compromise fuels year-end rally",
+      "title": "Bitcoin gives up earlier gains, on track for worst year since 2022 with 43% loss",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
-      "published": "2026-12-31 12:29:19"
+      "published": "2026-12-31 23:09:38"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2026-12-31T18:45:13.578957+00:00",
+  "fetchedAt": "2027-01-01T00:35:09.722974+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
