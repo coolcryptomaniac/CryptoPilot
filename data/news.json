@@ -276,16 +276,16 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
-      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
-      "published": "2027-01-01 12:13:25"
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 22:47:16"
     },
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 08:52:26"
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "published": "2027-01-01 12:13:25"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2027-01-01T17:24:51.250817+00:00",
+  "fetchedAt": "2027-01-01T23:37:34.498819+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
