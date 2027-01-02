@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "published": "Sat, 02 Jan 2027 13:47:43 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
       "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
       "published": "Sat, 02 Jan 2027 02:25:08 +0000"
@@ -99,11 +106,25 @@
       "published": "Wed, 30 Dec 2026 13:01:01 +0000"
     },
     {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "published": "Wed, 30 Dec 2026 11:55:26 +0000"
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 13:38:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 08:51:00 +0000"
+    },
+    {
+      "source": "Cointelegraph",
+      "sourceId": "cointelegraph",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 07:31:00 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -253,27 +274,6 @@
       "published": "Wed, 30 Dec 2026 19:09:45 +0000"
     },
     {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 18:25:50 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 16:21:32 +0000"
-    },
-    {
-      "source": "Cointelegraph",
-      "sourceId": "cointelegraph",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 30 Dec 2026 15:59:01 +0000"
-    },
-    {
       "source": "Investing.com",
       "sourceId": "investing",
       "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2027-01-02T06:14:42.217761+00:00",
+  "fetchedAt": "2027-01-02T13:49:32.759626+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
