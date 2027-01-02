@@ -3,6 +3,13 @@
     {
       "source": "CoinDesk",
       "sourceId": "coindesk",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "published": "Sat, 02 Jan 2027 02:25:08 +0000"
+    },
+    {
+      "source": "CoinDesk",
+      "sourceId": "coindesk",
       "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
       "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
       "published": "Fri, 01 Jan 2027 16:13:16 +0000"
@@ -97,13 +104,6 @@
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "published": "Wed, 30 Dec 2026 11:55:26 +0000"
-    },
-    {
-      "source": "CoinDesk",
-      "sourceId": "coindesk",
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "published": "Wed, 30 Dec 2026 10:15:47 +0000"
     },
     {
       "source": "Cointelegraph",
@@ -276,9 +276,9 @@
     {
       "source": "Investing.com",
       "sourceId": "investing",
-      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 22:47:16"
+      "published": "2027-01-02 05:52:37"
     },
     {
       "source": "Investing.com",
@@ -364,7 +364,7 @@
       "error": null
     }
   ],
-  "fetchedAt": "2027-01-01T23:37:34.498819+00:00",
+  "fetchedAt": "2027-01-02T06:14:42.217761+00:00",
   "mode": "github-actions-rss-cache",
   "copyright": "Headlines and publisher links only; full articles remain with their publishers."
 }
